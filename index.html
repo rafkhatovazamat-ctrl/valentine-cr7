@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>CR7 для тебя ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff3366, #ff6b6b, #ff9f1c);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      color: white;
+      touch-action: manipulation; /* лучше для тапов на телефоне */
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      height: 100%;
+      perspective: 1400px;
+      cursor: pointer;
+    }
+
+    .photo {
+      position: absolute;
+      width: 80%;
+      max-width: 340px;
+      height: auto;
+      aspect-ratio: 3/4;
+      background: white;
+      border: 12px solid #fff;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+      top: 15%;
+      left: 50%;
+      transform: translateX(-50%) translateY(180px) rotate(-12deg) scale(0.6);
+      opacity: 0;
+      transition: all 1.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      background-size: cover;
+      background-position: center;
+      z-index: 5;
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 100px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 0.9;
+      animation: pulse 2s infinite;
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50%      { transform: translate(-50%, -50%) scale(1.3); }
+    }
+
+    .container:active .photo,
+    .container:hover .photo {
+      opacity: 1;
+      transform: translateX(-50%) translateY(-100px) rotate(8deg) scale(1.05);
+    }
+
+    h1 {
+      position: absolute;
+      top: 8%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: clamp(2.5rem, 8vw, 4rem);
+      text-shadow: 4px 4px 12px rgba(0,0,0,0.7);
+      z-index: 20;
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .text {
+      position: absolute;
+      bottom: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: clamp(1.2rem, 5vw, 1.6rem);
+      text-align: center;
+      text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+      z-index: 20;
+      max-width: 90%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>С 14 февраля! ❤️ CR7</h1>
+
+  <div class="photo" 
+       style="background-image: url('https://wp.clutchpoints.com/wp-content/uploads/2023/09/Euro_2024_Cristiano_Ronaldo_all_smiles_in_Portugal_training.jpg');">
+  </div>
+
+  <div class="heart">💘</div>
+
+  <div class="text">
+    Коснись экрана — и Роналду вылетит к тебе ⚽🔥
+  </div>
+</div>
+
+</body>
+</html>
